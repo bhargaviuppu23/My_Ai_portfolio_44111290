@@ -1,0 +1,4 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS001,EMP001,AI Project,Backend Development,2026-12-07,5,100
+TS001,EMP001,AI Project,Testing,2026-12-07,4,100
+TS002,EMP002,Web Project,Frontend Development,2026-12-07,6,80

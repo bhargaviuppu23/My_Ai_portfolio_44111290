@@ -1,0 +1,307 @@
+entry_id,employee,project,task,date,hours,budget_hours
+TS0181,EMP023,E-Commerce Modernization,Backend Development: Developed scheduled processing and supporting backend functionality,2026-08-19,7.0,200
+TS0179,EMP022,E-Commerce Modernization,Backend Development: Implemented service-layer logic and business rules for e-commerce,2026-08-13,5.0,200
+TS0074,EMP001,AI Support Assistant,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-11,14.0,280
+TS0106,EMP002,Mobile Banking App,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-09-11,12.5,500
+TS0037,EMP010,Inventory Management System,Testing: Validated edge cases and verified fixes across test environments,2026-08-15,9.0,300
+TS0236,EMP020,Cloud Migration Initiative,Database Design: Created migration scripts and verified referential integrity,2026-11-12,6.0,400
+TS0079,EMP019,AI Support Assistant,UI/UX Design: Created wireframes and refined user flows for AI assistant,2026-10-10,8.5,280
+TS0004,EMP023,Customer Portal Revamp,Documentation: Updated release notes and recorded implementation decisions,2026-10-16,2.5,350
+TS0222,EMP014,Cloud Migration Initiative,Database Design: Reviewed data models and optimized queries used by application workflows,2026-08-31,6.0,400
+TS0292,EMP018,Analytics Dashboard,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-10-11,14.0,600
+TS0130,EMP022,Mobile Banking App,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-08-29,13.5,500
+TS0100,EMP016,AI Support Assistant,Documentation: Prepared technical documentation and updated setup instructions for AI assistant,2026-09-12,10.0,280
+TS0108,EMP007,Mobile Banking App,Database Design: Created migration scripts and verified referential integrity,2026-08-11,7.5,500
+TS0032,EMP016,Customer Portal Revamp,Database Design: Reviewed data models and optimized queries used by application workflows,2026-10-30,7.5,350
+TS0198,EMP025,E-Commerce Modernization,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-08-22,5.5,200
+TS0137,EMP002,HR Management Platform,Backend Development: Implemented service-layer logic and business rules for HR platform,2026-08-24,7.0,240
+TS0306,EMP019,Analytics Dashboard,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-09-09,13.5,600
+TS0019,EMP006,Customer Portal Revamp,Deployment: Prepared deployment configuration and validated the release for customer portal,2026-10-02,10.0,350
+TS0237,EMP007,Cloud Migration Initiative,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-10-11,10.5,400
+TS0214,EMP024,Cloud Migration Initiative,UI/UX Design: Created wireframes and refined user flows for cloud migration,2026-10-10,8.5,400
+TS0295,EMP020,Analytics Dashboard,Deployment: Prepared deployment configuration and validated the release for analytics dashboard,2026-10-31,13.5,600
+TS0129,EMP008,Mobile Banking App,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-09-11,9.0,500
+TS0282,EMP009,Analytics Dashboard,Database Design: Created migration scripts and verified referential integrity,2026-10-14,16.0,600
+TS0297,EMP005,Analytics Dashboard,Backend Development: Added validation and error handling to core application services,2026-10-29,16.0,600
+TS0286,EMP016,Analytics Dashboard,Deployment: Updated CI/CD pipeline settings and verified deployment workflow,2026-11-04,11.5,600
+TS0176,EMP007,E-Commerce Modernization,"Frontend Development: Improved form validation, navigation, and accessibility across e-commerce",2026-09-15,8.5,200
+TS0305,EMP006,Analytics Dashboard,Backend Development: Developed scheduled processing and supporting backend functionality,2026-08-02,21.5,600
+TS0090,EMP004,AI Support Assistant,API Integration: Integrated REST endpoints and mapped response data for AI assistant,2026-08-11,10.0,280
+TS0028,EMP009,Customer Portal Revamp,"Frontend Development: Improved form validation, navigation, and accessibility across customer portal",2026-08-18,5.5,350
+TS0009,EMP017,Customer Portal Revamp,Database Design: Updated schema relationships to support new reporting requirements,2026-08-29,9.0,350
+TS0262,EMP013,Internal Innovation Sandbox,"Frontend Development: Improved form validation, navigation, and accessibility across innovation sandbox",2026-09-14,1.5,0
+TS0259,EMP004,Internal Innovation Sandbox,Frontend Development: Implemented responsive dashboard components and refined page layouts for innovation sandbox,2026-08-31,7.0,0
+TS0139,EMP020,HR Management Platform,UI/UX Design: Created wireframes and refined user flows for HR platform,2026-08-03,10.5,240
+TS0113,EMP012,Mobile Banking App,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-11-07,9.0,500
+TS0177,EMP021,E-Commerce Modernization,Testing: Validated edge cases and verified fixes across test environments,2026-11-05,8.5,200
+TS0104,EMP021,Mobile Banking App,Backend Development: Implemented service-layer logic and business rules for mobile banking,2026-08-16,7.5,500
+TS0234,EMP019,Cloud Migration Initiative,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-11-05,3.0,400
+TS0257,EMP014,Internal Innovation Sandbox,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-09-16,5.5,0
+TS0117,EMP009,Mobile Banking App,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-08-22,13.5,500
+TS0293,EMP017,Analytics Dashboard,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-09-07,17.0,600
+TS0065,EMP007,Inventory Management System,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-10-12,7.5,300
+TS0135,EMP022,Mobile Banking App,Debugging: Resolved data handling and exception issues found during integration testing,2026-10-05,7.5,500
+TS0110,EMP015,Mobile Banking App,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-11-04,3.0,500
+TS0299,EMP020,Analytics Dashboard,Testing: Performed regression testing and documented reproducible defects,2026-08-18,16.0,600
+TS0253,EMP024,Internal Innovation Sandbox,Testing: Validated edge cases and verified fixes across test environments,2026-11-01,4.5,0
+TS0148,EMP014,HR Management Platform,Frontend Development: Implemented responsive dashboard components and refined page layouts for HR platform,2026-10-25,10.5,240
+TS0215,EMP016,Cloud Migration Initiative,Documentation: Updated release notes and recorded implementation decisions,2026-09-03,7.0,400
+TS0187,EMP007,E-Commerce Modernization,"Database Design: Designed relational tables, indexes, and constraints for e-commerce",2026-10-30,8.0,200
+TS0127,EMP006,Mobile Banking App,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-09-17,10.5,500
+TS0268,EMP002,Internal Innovation Sandbox,Frontend Development: Implemented responsive dashboard components and refined page layouts for innovation sandbox,2026-09-30,4.5,0
+TS0157,EMP020,HR Management Platform,Documentation: Prepared technical documentation and updated setup instructions for HR platform,2026-10-17,7.0,240
+TS0031,EMP024,Customer Portal Revamp,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-08-07,9.0,350
+TS0205,EMP010,Cloud Migration Initiative,Backend Development: Implemented service-layer logic and business rules for cloud migration,2026-10-05,10.5,400
+TS0010,EMP022,Customer Portal Revamp,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-10-20,6.5,350
+TS0007,EMP018,Customer Portal Revamp,Testing: Added automated unit tests for critical application workflows,2026-08-19,7.5,350
+TS0081,EMP024,AI Support Assistant,Deployment: Updated CI/CD pipeline settings and verified deployment workflow,2026-10-08,7.0,280
+TS0150,EMP006,HR Management Platform,"Frontend Development: Improved form validation, navigation, and accessibility across HR platform",2026-08-27,9.5,240
+TS0174,EMP001,E-Commerce Modernization,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-09-10,6.5,200
+TS0030,EMP022,Customer Portal Revamp,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-10-18,7.5,350
+TS0159,EMP025,HR Management Platform,"Frontend Development: Improved form validation, navigation, and accessibility across HR platform",2026-10-20,6.0,240
+TS0002,EMP018,Customer Portal Revamp,Backend Development: Developed scheduled processing and supporting backend functionality,2026-09-06,10.0,350
+TS0085,EMP009,AI Support Assistant,Debugging: Resolved data handling and exception issues found during integration testing,2026-10-14,10.0,280
+TS0170,EMP025,HR Management Platform,Debugging: Resolved data handling and exception issues found during integration testing,2026-10-09,6.0,240
+TS0021,EMP024,Customer Portal Revamp,Backend Development: Implemented service-layer logic and business rules for customer portal,2026-11-13,7.5,350
+TS0254,EMP005,Internal Innovation Sandbox,Debugging: Resolved data handling and exception issues found during integration testing,2026-09-25,4.5,0
+TS0302,EMP016,Analytics Dashboard,Frontend Development: Implemented responsive dashboard components and refined page layouts for analytics dashboard,2026-08-29,19.0,600
+TS0033,EMP022,Customer Portal Revamp,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-09-09,4.5,350
+TS0216,EMP013,Cloud Migration Initiative,Database Design: Reviewed data models and optimized queries used by application workflows,2026-10-04,5.5,400
+TS0017,EMP021,Customer Portal Revamp,Debugging: Resolved data handling and exception issues found during integration testing,2026-09-15,11.0,350
+TS0251,EMP009,Internal Innovation Sandbox,Deployment: Deployed the latest build to a staging environment and checked service health,2026-09-04,7.5,0
+TS0240,EMP021,Internal Innovation Sandbox,Database Design: Created migration scripts and verified referential integrity,2026-08-10,4.5,0
+TS0001,EMP025,Customer Portal Revamp,API Integration: Tested API contracts and resolved integration mismatches between services,2026-08-02,5.5,350
+TS0083,EMP014,AI Support Assistant,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-11-08,11.5,280
+TS0243,EMP015,Internal Innovation Sandbox,Backend Development: Added validation and error handling to core application services,2026-09-08,3.5,0
+TS0235,EMP025,Cloud Migration Initiative,Documentation: Prepared handover notes covering completed features and known limitations,2026-09-09,4.5,400
+TS0050,EMP024,Inventory Management System,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-08-18,10.0,300
+TS0264,EMP022,Internal Innovation Sandbox,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-10-02,6.0,0
+TS0256,EMP021,Internal Innovation Sandbox,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-31,6.0,0
+TS0053,EMP006,Inventory Management System,API Integration: Integrated REST endpoints and mapped response data for inventory platform,2026-09-17,10.0,300
+TS0190,EMP009,E-Commerce Modernization,API Integration: Tested API contracts and resolved integration mismatches between services,2026-11-03,5.5,200
+TS0220,EMP025,Cloud Migration Initiative,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-10-03,9.0,400
+TS0200,EMP017,E-Commerce Modernization,Frontend Development: Implemented responsive dashboard components and refined page layouts for e-commerce,2026-08-28,10.0,200
+TS0041,EMP008,Inventory Management System,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-11-08,8.0,300
+TS0227,EMP005,Cloud Migration Initiative,API Integration: Integrated REST endpoints and mapped response data for cloud migration,2026-08-20,9.0,400
+TS0280,EMP024,Analytics Dashboard,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-10-17,16.0,600
+TS0087,EMP016,AI Support Assistant,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-10-03,5.0,280
+TS0118,EMP012,Mobile Banking App,Testing: Created and executed functional test cases for mobile banking,2026-10-16,7.5,500
+TS0203,EMP004,E-Commerce Modernization,Documentation: Updated release notes and recorded implementation decisions,2026-08-26,4.5,200
+TS0011,EMP025,Customer Portal Revamp,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-10-07,9.0,350
+TS0024,EMP002,Customer Portal Revamp,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-19,3.5,350
+TS0060,EMP001,Inventory Management System,Documentation: Updated release notes and recorded implementation decisions,2026-09-24,8.5,300
+TS0168,EMP009,HR Management Platform,Backend Development: Added validation and error handling to core application services,2026-11-05,6.0,240
+TS0242,EMP001,Internal Innovation Sandbox,API Integration: Tested API contracts and resolved integration mismatches between services,2026-09-24,3.5,0
+TS0300,EMP001,Analytics Dashboard,Deployment: Deployed the latest build to a staging environment and checked service health,2026-11-07,21.5,600
+TS0142,EMP007,HR Management Platform,Testing: Created and executed functional test cases for HR platform,2026-10-06,8.5,240
+TS0035,EMP015,Inventory Management System,"Frontend Development: Improved form validation, navigation, and accessibility across inventory platform",2026-09-04,5.0,300
+TS0183,EMP013,E-Commerce Modernization,"Frontend Development: Improved form validation, navigation, and accessibility across e-commerce",2026-08-31,9.0,200
+TS0287,EMP023,Analytics Dashboard,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-11-15,9.0,600
+TS0143,EMP015,HR Management Platform,"Database Design: Designed relational tables, indexes, and constraints for HR platform",2026-08-24,5.0,240
+TS0099,EMP021,AI Support Assistant,Documentation: Prepared handover notes covering completed features and known limitations,2026-10-05,14.5,280
+TS0175,EMP013,E-Commerce Modernization,API Integration: Tested API contracts and resolved integration mismatches between services,2026-09-15,10.5,200
+TS0184,EMP023,E-Commerce Modernization,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-08-04,9.0,200
+TS0191,EMP015,E-Commerce Modernization,"Database Design: Designed relational tables, indexes, and constraints for e-commerce",2026-11-02,7.0,200
+TS0223,EMP017,Cloud Migration Initiative,Testing: Performed regression testing and documented reproducible defects,2026-10-12,9.0,400
+TS0020,EMP020,Customer Portal Revamp,Database Design: Reviewed data models and optimized queries used by application workflows,2026-09-29,4.5,350
+TS0229,EMP005,Cloud Migration Initiative,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-08-31,12.0,400
+TS0094,EMP004,AI Support Assistant,Database Design: Reviewed data models and optimized queries used by application workflows,2026-09-25,7.0,280
+TS0092,EMP006,AI Support Assistant,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-08-26,11.5,280
+TS0278,EMP024,Analytics Dashboard,Backend Development: Added validation and error handling to core application services,2026-09-14,17.0,600
+TS0112,EMP018,Mobile Banking App,Documentation: Prepared handover notes covering completed features and known limitations,2026-11-11,6.0,500
+TS0210,EMP008,Cloud Migration Initiative,Database Design: Created migration scripts and verified referential integrity,2026-09-12,10.0,400
+TS0114,EMP005,Mobile Banking App,Debugging: Investigated production-like errors and fixed defects in mobile banking,2026-08-16,7.5,500
+TS0088,EMP012,AI Support Assistant,Documentation: Prepared handover notes covering completed features and known limitations,2026-09-29,10.0,280
+TS0105,EMP008,Mobile Banking App,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-09-19,15.5,500
+TS0252,EMP015,Internal Innovation Sandbox,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-10-13,4.5,0
+TS0096,EMP009,AI Support Assistant,Deployment: Deployed the latest build to a staging environment and checked service health,2026-10-31,7.0,280
+TS0232,EMP022,Cloud Migration Initiative,Testing: Created and executed functional test cases for cloud migration,2026-10-10,7.5,400
+TS0231,EMP023,Cloud Migration Initiative,UI/UX Design: Created wireframes and refined user flows for cloud migration,2026-08-15,12.0,400
+TS0145,EMP019,HR Management Platform,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-30,9.5,240
+TS0245,EMP022,Internal Innovation Sandbox,Debugging: Investigated production-like errors and fixed defects in innovation sandbox,2026-08-19,4.5,0
+TS0288,EMP005,Analytics Dashboard,Backend Development: Added validation and error handling to core application services,2026-09-29,7.0,600
+TS0039,EMP013,Inventory Management System,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-10-11,9.0,300
+TS0186,EMP005,E-Commerce Modernization,Debugging: Resolved data handling and exception issues found during integration testing,2026-08-17,5.5,200
+TS0221,EMP004,Cloud Migration Initiative,Backend Development: Implemented service-layer logic and business rules for cloud migration,2026-10-07,9.0,400
+TS0195,EMP023,E-Commerce Modernization,Database Design: Created migration scripts and verified referential integrity,2026-10-30,8.0,200
+TS0304,EMP018,Analytics Dashboard,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-09-30,16.0,600
+TS0301,EMP004,Analytics Dashboard,Documentation: Prepared technical documentation and updated setup instructions for analytics dashboard,2026-09-11,19.0,600
+TS0059,EMP024,Inventory Management System,Backend Development: Implemented service-layer logic and business rules for inventory platform,2026-10-13,6.0,300
+TS0193,EMP001,E-Commerce Modernization,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-10-25,8.0,200
+TS0049,EMP002,Inventory Management System,Testing: Created and executed functional test cases for inventory platform,2026-08-04,6.0,300
+TS0239,EMP018,Internal Innovation Sandbox,Documentation: Prepared technical documentation and updated setup instructions for innovation sandbox,2026-11-05,4.0,0
+TS0062,EMP007,Inventory Management System,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-09-08,8.5,300
+TS0016,EMP024,Customer Portal Revamp,Deployment: Deployed the latest build to a staging environment and checked service health,2026-09-07,7.5,350
+TS0064,EMP008,Inventory Management System,Deployment: Prepared deployment configuration and validated the release for inventory platform,2026-09-17,7.5,300
+TS0160,EMP007,HR Management Platform,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-11-08,6.0,240
+TS0219,EMP001,Cloud Migration Initiative,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-10-11,10.5,400
+TS0213,EMP004,Cloud Migration Initiative,API Integration: Implemented request authentication and standardized API error responses,2026-08-30,8.5,400
+TS0271,EMP013,Internal Innovation Sandbox,Testing: Created and executed functional test cases for innovation sandbox,2026-11-12,7.0,0
+TS0279,EMP017,Analytics Dashboard,Documentation: Updated release notes and recorded implementation decisions,2026-10-28,11.0,600
+TS0291,EMP003,Analytics Dashboard,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-11-15,14.0,600
+TS0298,EMP013,Analytics Dashboard,Debugging: Resolved data handling and exception issues found during integration testing,2026-10-20,17.0,600
+TS0023,EMP012,Customer Portal Revamp,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-08-16,5.5,350
+TS0109,EMP019,Mobile Banking App,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-09-08,10.5,500
+TS0133,EMP021,Mobile Banking App,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-11-03,9.0,500
+TS0182,EMP016,E-Commerce Modernization,Testing: Added automated unit tests for critical application workflows,2026-10-09,8.0,200
+TS0107,EMP016,Mobile Banking App,Debugging: Resolved data handling and exception issues found during integration testing,2026-10-29,9.0,500
+TS0162,EMP025,HR Management Platform,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-09-14,9.5,240
+TS0211,EMP020,Cloud Migration Initiative,Frontend Development: Implemented responsive dashboard components and refined page layouts for cloud migration,2026-11-09,10.0,400
+TS0093,EMP025,AI Support Assistant,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-09-13,8.5,280
+TS0111,EMP022,Mobile Banking App,Database Design: Created migration scripts and verified referential integrity,2026-09-11,7.5,500
+TS0098,EMP015,AI Support Assistant,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-09-12,8.5,280
+TS0022,EMP012,Customer Portal Revamp,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-10-30,9.0,350
+TS0155,EMP013,HR Management Platform,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-08-02,6.0,240
+TS0284,EMP002,Analytics Dashboard,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-08-27,14.0,600
+TS0189,EMP016,E-Commerce Modernization,Debugging: Resolved data handling and exception issues found during integration testing,2026-08-14,10.0,200
+TS0052,EMP019,Inventory Management System,Testing: Validated edge cases and verified fixes across test environments,2026-10-15,11.0,300
+TS0281,EMP002,Analytics Dashboard,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-10-28,16.0,600
+TS0051,EMP014,Inventory Management System,UI/UX Design: Created wireframes and refined user flows for inventory platform,2026-09-01,8.5,300
+TS0247,EMP004,Internal Innovation Sandbox,"Database Design: Designed relational tables, indexes, and constraints for innovation sandbox",2026-10-06,4.0,0
+TS0166,EMP016,HR Management Platform,Deployment: Deployed the latest build to a staging environment and checked service health,2026-08-20,5.0,240
+TS0151,EMP018,HR Management Platform,Testing: Added automated unit tests for critical application workflows,2026-10-25,8.5,240
+TS0034,EMP016,Customer Portal Revamp,Deployment: Prepared deployment configuration and validated the release for customer portal,2026-09-29,5.5,350
+TS0072,EMP002,AI Support Assistant,Database Design: Created migration scripts and verified referential integrity,2026-09-30,9.5,280
+TS0115,EMP002,Mobile Banking App,Testing: Validated edge cases and verified fixes across test environments,2026-10-06,10.5,500
+TS0294,EMP025,Analytics Dashboard,Backend Development: Implemented service-layer logic and business rules for analytics dashboard,2026-11-04,14.0,600
+TS0272,EMP001,Internal Innovation Sandbox,API Integration: Integrated REST endpoints and mapped response data for innovation sandbox,2026-08-13,3.0,0
+TS0248,EMP017,Internal Innovation Sandbox,Debugging: Investigated production-like errors and fixed defects in innovation sandbox,2026-10-15,2.5,0
+TS0006,EMP012,Customer Portal Revamp,Documentation: Prepared handover notes covering completed features and known limitations,2026-10-05,7.5,350
+TS0261,EMP017,Internal Innovation Sandbox,Deployment: Updated CI/CD pipeline settings and verified deployment workflow,2026-10-08,4.0,0
+TS0082,EMP002,AI Support Assistant,Database Design: Updated schema relationships to support new reporting requirements,2026-08-31,3.5,280
+TS0156,EMP009,HR Management Platform,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-09-23,5.0,240
+TS0303,EMP013,Analytics Dashboard,API Integration: Implemented request authentication and standardized API error responses,2026-10-31,21.5,600
+TS0138,EMP002,HR Management Platform,Backend Development: Developed scheduled processing and supporting backend functionality,2026-09-25,6.0,240
+TS0228,EMP009,Cloud Migration Initiative,API Integration: Tested API contracts and resolved integration mismatches between services,2026-08-31,12.0,400
+TS0089,EMP024,AI Support Assistant,Database Design: Updated schema relationships to support new reporting requirements,2026-09-25,10.0,280
+TS0054,EMP014,Inventory Management System,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-10-22,8.5,300
+TS0192,EMP011,E-Commerce Modernization,Deployment: Updated CI/CD pipeline settings and verified deployment workflow,2026-08-01,9.0,200
+TS0003,EMP017,Customer Portal Revamp,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-09-13,10.5,350
+TS0013,EMP004,Customer Portal Revamp,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-10-27,9.0,350
+TS0147,EMP025,HR Management Platform,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-10-21,6.0,240
+TS0212,EMP016,Cloud Migration Initiative,Database Design: Updated schema relationships to support new reporting requirements,2026-09-06,7.0,400
+TS0238,EMP023,Cloud Migration Initiative,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-09-23,10.5,400
+TS0029,EMP004,Customer Portal Revamp,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-08-19,4.5,350
+TS0097,EMP021,AI Support Assistant,Debugging: Investigated production-like errors and fixed defects in AI assistant,2026-10-29,7.0,280
+TS0124,EMP014,Mobile Banking App,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-08-04,10.5,500
+TS0270,EMP005,Internal Innovation Sandbox,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-08-17,6.0,0
+TS0224,EMP014,Cloud Migration Initiative,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-08-21,12.0,400
+TS0172,EMP012,E-Commerce Modernization,Testing: Added automated unit tests for critical application workflows,2026-09-30,13.0,200
+TS0274,EMP004,Analytics Dashboard,Backend Development: Implemented service-layer logic and business rules for analytics dashboard,2026-11-11,13.0,600
+TS0063,EMP021,Inventory Management System,Database Design: Created migration scripts and verified referential integrity,2026-11-12,11.0,300
+TS0048,EMP020,Inventory Management System,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-08-25,7.5,300
+TS0044,EMP015,Inventory Management System,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-08-15,5.0,300
+TS0026,EMP019,Customer Portal Revamp,Documentation: Prepared technical documentation and updated setup instructions for customer portal,2026-11-01,6.5,350
+TS0042,EMP015,Inventory Management System,Backend Development: Developed scheduled processing and supporting backend functionality,2026-10-11,7.5,300
+TS0095,EMP009,AI Support Assistant,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-08-28,11.5,280
+TS0225,EMP023,Cloud Migration Initiative,Database Design: Created migration scripts and verified referential integrity,2026-11-13,7.5,400
+TS0275,EMP013,Analytics Dashboard,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-09-20,21.5,600
+TS0080,EMP003,AI Support Assistant,Backend Development: Developed scheduled processing and supporting backend functionality,2026-11-03,5.0,280
+TS0188,EMP013,E-Commerce Modernization,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-08-28,10.0,200
+TS0194,EMP019,E-Commerce Modernization,API Integration: Integrated REST endpoints and mapped response data for e-commerce,2026-08-28,5.5,200
+TS0075,EMP013,AI Support Assistant,Frontend Development: Implemented responsive dashboard components and refined page layouts for AI assistant,2026-08-19,11.0,280
+TS0246,EMP021,Internal Innovation Sandbox,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-09-01,4.5,0
+TS0199,EMP010,E-Commerce Modernization,Database Design: Reviewed data models and optimized queries used by application workflows,2026-08-10,7.0,200
+TS0201,EMP018,E-Commerce Modernization,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-11-11,4.5,200
+TS0196,EMP021,E-Commerce Modernization,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-09-28,8.0,200
+TS0141,EMP013,HR Management Platform,API Integration: Tested API contracts and resolved integration mismatches between services,2026-08-05,9.5,240
+TS0076,EMP005,AI Support Assistant,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-08-26,9.5,280
+TS0027,EMP001,Customer Portal Revamp,"Database Design: Designed relational tables, indexes, and constraints for customer portal",2026-09-01,11.0,350
+TS0153,EMP023,HR Management Platform,"Database Design: Designed relational tables, indexes, and constraints for HR platform",2026-08-10,10.5,240
+TS0269,EMP004,Internal Innovation Sandbox,Debugging: Resolved data handling and exception issues found during integration testing,2026-09-19,7.5,0
+TS0209,EMP021,Cloud Migration Initiative,Documentation: Prepared technical documentation and updated setup instructions for cloud migration,2026-08-09,8.5,400
+TS0233,EMP002,Cloud Migration Initiative,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-08-24,10.5,400
+TS0163,EMP014,HR Management Platform,Deployment: Prepared deployment configuration and validated the release for HR platform,2026-10-23,2.5,240
+TS0217,EMP021,Cloud Migration Initiative,Debugging: Resolved data handling and exception issues found during integration testing,2026-08-11,12.5,400
+TS0144,EMP009,HR Management Platform,Database Design: Reviewed data models and optimized queries used by application workflows,2026-08-15,3.5,240
+TS0043,EMP018,Inventory Management System,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-05,6.0,300
+TS0154,EMP017,HR Management Platform,Documentation: Prepared handover notes covering completed features and known limitations,2026-09-09,7.0,240
+TS0255,EMP010,Internal Innovation Sandbox,UI/UX Design: Created wireframes and refined user flows for innovation sandbox,2026-11-03,3.0,0
+TS0045,EMP014,Inventory Management System,Documentation: Prepared handover notes covering completed features and known limitations,2026-08-10,11.0,300
+TS0258,EMP010,Internal Innovation Sandbox,Documentation: Prepared technical documentation and updated setup instructions for innovation sandbox,2026-08-05,5.5,0
+TS0102,EMP015,AI Support Assistant,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-11-15,14.0,280
+TS0057,EMP013,Inventory Management System,Testing: Added automated unit tests for critical application workflows,2026-11-10,7.5,300
+TS0296,EMP004,Analytics Dashboard,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-08-19,11.0,600
+TS0078,EMP007,AI Support Assistant,Backend Development: Added validation and error handling to core application services,2026-09-01,10.0,280
+TS0025,EMP011,Customer Portal Revamp,Debugging: Resolved data handling and exception issues found during integration testing,2026-09-23,7.5,350
+TS0180,EMP003,E-Commerce Modernization,Testing: Performed regression testing and documented reproducible defects,2026-10-18,5.0,200
+TS0267,EMP014,Internal Innovation Sandbox,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-11-12,4.0,0
+TS0146,EMP018,HR Management Platform,Database Design: Reviewed data models and optimized queries used by application workflows,2026-09-06,8.5,240
+TS0161,EMP023,HR Management Platform,Backend Development: Added validation and error handling to core application services,2026-10-21,9.5,240
+TS0265,EMP020,Internal Innovation Sandbox,Backend Development: Developed scheduled processing and supporting backend functionality,2026-11-15,4.5,0
+TS0014,EMP003,Customer Portal Revamp,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-11-12,7.5,350
+TS0128,EMP001,Mobile Banking App,Testing: Created and executed functional test cases for mobile banking,2026-11-07,6.0,500
+TS0126,EMP020,Mobile Banking App,Testing: Validated edge cases and verified fixes across test environments,2026-10-29,9.0,500
+TS0066,EMP014,Inventory Management System,Documentation: Updated release notes and recorded implementation decisions,2026-08-20,7.5,300
+TS0285,EMP012,Analytics Dashboard,Database Design: Updated schema relationships to support new reporting requirements,2026-08-29,17.0,600
+TS0012,EMP011,Customer Portal Revamp,"Frontend Development: Improved form validation, navigation, and accessibility across customer portal",2026-08-04,6.5,350
+TS0047,EMP008,Inventory Management System,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-10-29,12.5,300
+TS0061,EMP009,Inventory Management System,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-10-06,7.5,300
+TS0266,EMP015,Internal Innovation Sandbox,Backend Development: Added validation and error handling to core application services,2026-08-19,4.0,0
+TS0134,EMP014,Mobile Banking App,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-10-15,9.0,500
+TS0046,EMP002,Inventory Management System,Documentation: Updated release notes and recorded implementation decisions,2026-10-06,5.0,300
+TS0171,EMP005,E-Commerce Modernization,API Integration: Tested API contracts and resolved integration mismatches between services,2026-10-20,14.0,200
+TS0197,EMP006,E-Commerce Modernization,Testing: Performed regression testing and documented reproducible defects,2026-09-14,7.0,200
+TS0260,EMP019,Internal Innovation Sandbox,API Integration: Integrated REST endpoints and mapped response data for innovation sandbox,2026-11-09,2.5,0
+TS0167,EMP005,HR Management Platform,Documentation: Prepared handover notes covering completed features and known limitations,2026-09-07,5.0,240
+TS0276,EMP021,Analytics Dashboard,Testing: Performed regression testing and documented reproducible defects,2026-08-29,6.5,600
+TS0086,EMP017,AI Support Assistant,Testing: Validated edge cases and verified fixes across test environments,2026-08-22,13.0,280
+TS0136,EMP018,Mobile Banking App,API Integration: Tested API contracts and resolved integration mismatches between services,2026-10-07,10.5,500
+TS0071,EMP011,AI Support Assistant,Debugging: Investigated production-like errors and fixed defects in AI assistant,2026-11-15,11.0,280
+TS0218,EMP013,Cloud Migration Initiative,Backend Development: Added validation and error handling to core application services,2026-09-03,7.5,400
+TS0008,EMP007,Customer Portal Revamp,API Integration: Tested API contracts and resolved integration mismatches between services,2026-10-10,2.0,350
+TS0165,EMP024,HR Management Platform,UI/UX Design: Created wireframes and refined user flows for HR platform,2026-10-26,6.0,240
+TS0140,EMP004,HR Management Platform,Database Design: Updated schema relationships to support new reporting requirements,2026-10-22,10.5,240
+TS0070,EMP021,AI Support Assistant,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-08-21,13.0,280
+TS0132,EMP011,Mobile Banking App,Debugging: Resolved data handling and exception issues found during integration testing,2026-08-01,12.0,500
+TS0273,EMP018,Analytics Dashboard,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-10-12,14.0,600
+TS0289,EMP007,Analytics Dashboard,Documentation: Updated release notes and recorded implementation decisions,2026-11-14,14.0,600
+TS0207,EMP015,Cloud Migration Initiative,Testing: Created and executed functional test cases for cloud migration,2026-08-02,10.0,400
+TS0241,EMP001,Internal Innovation Sandbox,Testing: Created and executed functional test cases for innovation sandbox,2026-08-20,3.5,0
+TS0123,EMP025,Mobile Banking App,"Frontend Development: Improved form validation, navigation, and accessibility across mobile banking",2026-10-20,9.0,500
+TS0244,EMP011,Internal Innovation Sandbox,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-09-06,1.5,0
+TS0116,EMP019,Mobile Banking App,UI/UX Design: Created wireframes and refined user flows for mobile banking,2026-09-10,10.5,500
+TS0277,EMP001,Analytics Dashboard,Backend Development: Developed scheduled processing and supporting backend functionality,2026-11-01,11.0,600
+TS0226,EMP025,Cloud Migration Initiative,"Database Design: Designed relational tables, indexes, and constraints for cloud migration",2026-09-20,6.0,400
+TS0164,EMP021,HR Management Platform,Backend Development: Implemented service-layer logic and business rules for HR platform,2026-11-05,5.0,240
+TS0249,EMP010,Internal Innovation Sandbox,UI/UX Design: Conducted a usability review and incorporated feedback into screen designs,2026-10-01,2.5,0
+TS0101,EMP010,AI Support Assistant,API Integration: Tested API contracts and resolved integration mismatches between services,2026-10-20,10.0,280
+TS0056,EMP005,Inventory Management System,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-08-17,10.0,300
+TS0121,EMP009,Mobile Banking App,API Integration: Implemented request authentication and standardized API error responses,2026-08-07,9.0,500
+TS0250,EMP006,Internal Innovation Sandbox,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-08-31,4.5,0
+TS0263,EMP020,Internal Innovation Sandbox,Deployment: Deployed the latest build to a staging environment and checked service health,2026-11-05,4.5,0
+TS0073,EMP009,AI Support Assistant,API Integration: Tested API contracts and resolved integration mismatches between services,2026-09-21,8.0,280
+TS0125,EMP017,Mobile Banking App,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-09-11,12.0,500
+TS0120,EMP024,Mobile Banking App,"Frontend Development: Improved form validation, navigation, and accessibility across mobile banking",2026-08-09,7.5,500
+TS0055,EMP016,Inventory Management System,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-08-02,6.0,300
+TS0018,EMP010,Customer Portal Revamp,Backend Development: Added validation and error handling to core application services,2026-08-09,10.0,350
+TS0038,EMP021,Inventory Management System,Backend Development: Refactored backend modules to improve maintainability and request handling,2026-11-07,5.5,300
+TS0283,EMP003,Analytics Dashboard,Database Design: Updated schema relationships to support new reporting requirements,2026-11-09,14.0,600
+TS0036,EMP020,Inventory Management System,Testing: Performed regression testing and documented reproducible defects,2026-08-09,2.5,300
+TS0202,EMP022,E-Commerce Modernization,Documentation: Prepared technical documentation and updated setup instructions for e-commerce,2026-09-21,7.0,200
+TS0040,EMP002,Inventory Management System,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-09-29,6.5,300
+TS0173,EMP019,E-Commerce Modernization,Debugging: Analyzed performance bottlenecks and verified corrective changes,2026-11-05,6.5,200
+TS0131,EMP023,Mobile Banking App,UI/UX Design: Reviewed interaction patterns and prepared updated interface specifications,2026-10-05,7.5,500
+TS0122,EMP002,Mobile Banking App,Testing: Validated edge cases and verified fixes across test environments,2026-08-24,9.0,500
+TS0158,EMP020,HR Management Platform,Frontend Development: Built reusable UI components and connected frontend state to project workflows,2026-08-06,3.5,240
+TS0015,EMP014,Customer Portal Revamp,Database Design: Updated schema relationships to support new reporting requirements,2026-08-06,5.5,350
+TS0005,EMP020,Customer Portal Revamp,API Integration: Integrated REST endpoints and mapped response data for customer portal,2026-10-21,9.0,350
+TS0077,EMP009,AI Support Assistant,Debugging: Investigated production-like errors and fixed defects in AI assistant,2026-10-11,11.5,280
+TS0169,EMP011,HR Management Platform,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-10-09,7.0,240
+TS0185,EMP012,E-Commerce Modernization,Deployment: Performed post-deployment smoke checks and reviewed application logs,2026-09-27,4.5,200
+TS0069,EMP013,AI Support Assistant,Backend Development: Implemented service-layer logic and business rules for AI assistant,2026-08-02,14.0,280
+TS0091,EMP005,AI Support Assistant,API Integration: Connected application services with external APIs and handled timeout scenarios,2026-09-17,13.0,280
+TS0103,EMP005,Mobile Banking App,Backend Development: Developed scheduled processing and supporting backend functionality,2026-10-28,15.0,500
+TS0204,EMP008,E-Commerce Modernization,Database Design: Reviewed data models and optimized queries used by application workflows,2026-11-11,4.5,200
+TS0290,EMP023,Analytics Dashboard,"Documentation: Documented API behavior, configuration steps, and operational procedures",2026-09-15,17.0,600
+TS0119,EMP006,Mobile Banking App,Documentation: Prepared handover notes covering completed features and known limitations,2026-10-17,12.0,500
+TS0067,EMP017,Inventory Management System,Deployment: Prepared deployment configuration and validated the release for inventory platform,2026-08-26,8.5,300
+TS0230,EMP023,Cloud Migration Initiative,UI/UX Design: Designed dashboard visualizations and documented component behavior,2026-10-10,9.0,400
+TS0149,EMP010,HR Management Platform,API Integration: Integrated REST endpoints and mapped response data for HR platform,2026-10-21,9.5,240
+TS0084,EMP005,AI Support Assistant,Frontend Development: Optimized client-side rendering and resolved layout issues on multiple screen sizes,2026-10-11,8.5,280
+TS0068,EMP011,Inventory Management System,Frontend Development: Implemented responsive dashboard components and refined page layouts for inventory platform,2026-10-26,10.0,300
+TS0058,EMP017,Inventory Management System,Documentation: Prepared handover notes covering completed features and known limitations,2026-10-16,10.0,300
+TS0208,EMP017,Cloud Migration Initiative,API Integration: Tested API contracts and resolved integration mismatches between services,2026-09-06,10.0,400
+TS0152,EMP013,HR Management Platform,Testing: Validated edge cases and verified fixes across test environments,2026-08-11,5.0,240
+TS0206,EMP016,Cloud Migration Initiative,Debugging: Traced intermittent failures through application logs and corrected root causes,2026-08-21,9.0,400
+TS0178,EMP013,E-Commerce Modernization,Database Design: Updated schema relationships to support new reporting requirements,2026-09-09,10.5,200
